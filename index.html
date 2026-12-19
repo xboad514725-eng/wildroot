@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WILDROOT — Botanical apothecary</title>
+<meta name="description" content="WILDROOT. Cold-pressed botanicals in three jars. Sixty millilitres at a time, decanted by hand.">
+<meta name="theme-color" content="#efe9dd">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.161.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">WILDROOT</a>
+  <nav>
+    <a href="#jars">The three</a>
+    <a href="#method">Method</a>
+    <a href="#contact">Stockists</a>
+  </nav>
+  <a class="bag" href="#contact">Bag <span>(0)</span></a>
+</header>
+
+<main id="top">
+<div class="track" id="track">
+  <div class="stage" id="stage">
+    <canvas id="scene" aria-label="Three botanical jars, floating and turning"></canvas>
+    <div class="grade" aria-hidden="true"></div>
+
+    <div class="beat beat-hero is-on" data-from="0" data-to="0.24">
+      <p class="eyebrow">Botanical apothecary · small batch</p>
+      <h1>Three jars.<br>Nothing else<br><em>in them.</em></h1>
+      <p class="sub">Cold-pressed botanicals, decanted by hand, sixty millilitres at a time.</p>
+      <div class="hint"><span>Scroll</span><i></i></div>
+    </div>
+
+    <div class="beat beat-1" data-from="0.26" data-to="0.50">
+      <p class="eyebrow">01 — Calendula salve</p>
+      <h2>Calendula<br>and beeswax.</h2>
+      <p class="sub">Calendula steeped for six weeks, then set with local beeswax. For hands, elbows and anything that has been out in the wind.</p>
+      <p class="price">60 ml · £24</p>
+    </div>
+
+    <div class="beat beat-2" data-from="0.52" data-to="0.74">
+      <p class="eyebrow">02 — Nettle balm</p>
+      <h2>Nettle,<br>cooled slow.</h2>
+      <p class="sub">Nettle and yarrow, pressed cold so nothing bitter comes through. Sinks in under a minute and leaves no film.</p>
+      <p class="price">60 ml · £22</p>
+    </div>
+
+    <div class="beat beat-3" data-from="0.76" data-to="1.01">
+      <p class="eyebrow">03 — Rose clay mask</p>
+      <h2>Rose clay,<br>nothing added.</h2>
+      <p class="sub">Three ingredients. Rose clay, kaolin, and water from the still. Ten minutes and rinse. The jar is the whole range.</p>
+      <p class="price">60 ml · £26</p>
+    </div>
+
+    <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+  </div>
+</div>
+
+<section class="index" id="jars">
+  <div class="sec-head">
+    <p class="eyebrow">The three</p>
+    <h2>Sixty millilitres,<br>three times.</h2>
+  </div>
+  <ul class="rows">
+    <li class="row">
+      <span class="n">01</span>
+      <div class="r-main"><h3>Calendula Salve</h3><p>Calendula, beeswax, olive oil. Thick, yellow, and it smells like a garden shed in the best way.</p></div>
+      <span class="r-ing">3 ingredients</span><span class="r-price">£24</span>
+    </li>
+    <li class="row">
+      <span class="n">02</span>
+      <div class="r-main"><h3>Nettle Balm</h3><p>Nettle, yarrow, sunflower oil. Cool on the skin, unscented, and it disappears in under a minute.</p></div>
+      <span class="r-ing">3 ingredients</span><span class="r-price">£22</span>
+    </li>
+    <li class="row">
+      <span class="n">03</span>
+      <div class="r-main"><h3>Rose Clay Mask</h3><p>Rose clay, kaolin, still water. Ten minutes, then rinse. Nothing else in the jar.</p></div>
+      <span class="r-ing">3 ingredients</span><span class="r-price">£26</span>
+    </li>
+  </ul>
+</section>
+
+<section class="method" id="method">
+  <div class="m-copy">
+    <p class="eyebrow">Method</p>
+    <h2>Made in a room<br>with one window.</h2>
+    <p>Everything is pressed, steeped and poured in the same room. The batches are small enough that one person signs the bottom of every jar, and the number on the label is the batch, not a decoration.</p>
+    <p>Nothing is added to make a jar last longer than the plant does. If it separates, it is meant to. Roll it between your hands.</p>
+  </div>
+  <div class="m-facts">
+    <div><span>Batch size</span><b>120 jars</b></div>
+    <div><span>Steep</span><b>6 weeks</b></div>
+    <div><span>Ingredients</span><b>Three, each</b></div>
+    <div><span>Jar</span><b>Amber glass</b></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <p class="eyebrow">Stockists &amp; refills</p>
+  <h2>Bring the jar back.<br><em>We fill it again.</em></h2>
+  <a class="mail" href="mailto:hello@wildroot.studio">hello@wildroot.studio</a>
+  <p class="fine">Refills £4 off · Returned jars are washed and reused · Nothing is thrown out</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>WILDROOT</span>
+  <span>Botanical apothecary</span>
+  <span class="fine-f">Site by BOADX</span>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
